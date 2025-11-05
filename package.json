@@ -1,0 +1,28 @@
+{
+  "name": "jsharpener",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript code analyzer for call graphs, dead code detection, and documentation",
+  "main": "dist/index.js",
+  "bin": {
+    "jsharpener": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli/index.js",
+    "test": "jest"
+  },
+  "keywords": ["javascript", "typescript", "analyzer", "call-graph", "tree-shaking", "dead-code"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "fast-glob": "^3.3.2",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1"
+  }
+}
